@@ -1,0 +1,18 @@
+# Core web frameworks
+Django>=5.2,<6.2
+fastapi
+uvicorn[standard]
+
+# Database and configuration
+psycopg[binary]
+python-dotenv
+
+# Data science / machine learning
+numpy
+pandas
+scikit-learn
+
+# API integration and testing
+httpx
+pytest
+pytest-django

@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: study_sphere_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: study_sphere
+      POSTGRES_USER: study_sphere_user
+      POSTGRES_PASSWORD: change_me_locally
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
