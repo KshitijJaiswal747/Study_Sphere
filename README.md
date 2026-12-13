@@ -1,2 +1,2 @@
 # Study_Sphere
-AI-powered smart study management &amp; learning analytics platform built with Django, DRF, Pandas/NumPy, and Chart.js.
+AI-powered intelligent study management and personalised learning platform built with Django, FastAPI, and ML/RAG.
